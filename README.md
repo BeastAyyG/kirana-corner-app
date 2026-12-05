@@ -49,7 +49,7 @@ Research and feature-parity mapping: [docs/01-VISION-AND-RESEARCH.md](docs/01-VI
 ## Verify
 
 ```sh
-npm run check      # syntax + 26 tests (v1 pickup + v2 delivery platform)
+npm run check      # syntax + 27 tests (v1 pickup + v2 delivery platform)
 npm run smoke      # boots a real server and runs the full delivery lifecycle — 23 checks
 npm run seed       # print DB counts + demo phones
 npm run backup     # safe live snapshots of both DBs (VACUUM INTO, keeps 14)
